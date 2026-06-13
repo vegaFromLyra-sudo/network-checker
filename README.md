@@ -10,7 +10,7 @@ A simple Python-based network diagnostics tool developed for a DevOps bootcamp c
 - Test connectivity to Google DNS
 - Test connectivity to external services
 - Verify access to Hamrah Academy
-- Save network reports to a text file
+- Save network reports to a JSON file
 
 ## Technologies
 
