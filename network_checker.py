@@ -167,7 +167,7 @@ def main():
         "services": {
             "google_dns_tcp": google_dns_test,
             "youtube": check_http_service("https://youtube.com"),
-            "hamrah_academy": check_http_service("https://hamrah.academy")
+            "aparat": check_http_service("https://aparat.com")
         }
     }
 
