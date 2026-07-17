@@ -30,7 +30,7 @@ python network_checker.py
 - Gateway Detection
 - Google DNS Connectivity
 - YouTube Connectivity
-- Hamrah Academy Connectivity
+- Aparat Connectivity
 
 ## Author
 
